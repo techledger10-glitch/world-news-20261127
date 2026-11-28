@@ -47,55 +47,61 @@ body {
 .page {
   width: 1024px;
   height: 1024px;
-  padding: 16px 26px 12px 26px;
+  padding: 0 26px;
   display: grid;
-  grid-template-rows: 78px 320px 320px 252px 110px 1fr;
+  grid-template-rows: 140px 320px 250px 210px 34px 46px 24px;
   background: var(--paper);
   overflow: hidden;
 }
 
-/* ---------- masthead ---------- */
-.masthead { text-align: center; border-bottom: 3px double var(--rule); padding-bottom: 8px; height: 78px; overflow: hidden; }
+/* ---------- masthead: three centred lines, fixed 140px ---------- */
+.masthead {
+  text-align: center;
+  height: 140px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 6px;
+  border-bottom: 3px double var(--rule);
+}
 .wordmark {
   font-family: 'Playfair Display', Georgia, serif;
   font-weight: 900;
-  font-size: 46px;
-  letter-spacing: 5px;
+  font-size: 62px;
+  letter-spacing: 6px;
   line-height: 1;
+  white-space: nowrap;
 }
-.dateline {
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
+.dateband {
+  border-top: 1.5px solid var(--rule);
+  border-bottom: 1.5px solid var(--rule);
+  padding: 4px 0;
+}
+.dateband .date {
   font-family: 'Archivo', sans-serif;
-  font-size: 15px;
-  font-weight: 600;
-  letter-spacing: 1.5px;
-  text-transform: uppercase;
-  margin-top: 6px;
-}
-.dateline .date {
-  font-size: 20px;
+  font-size: 28px;
   font-weight: 800;
   color: var(--accent);
-  letter-spacing: 2px;
+  letter-spacing: 4px;
+  white-space: nowrap;
 }
 .strap {
   font-family: 'Archivo', sans-serif;
   font-size: 13px;
   color: var(--ink-soft);
-  letter-spacing: 0.4px;
-  margin-top: 3px;
-  font-style: italic;
+  letter-spacing: 1px;
+  white-space: nowrap;
 }
 
 /* ---------- lead ---------- */
 .lead {
   display: grid;
-  grid-template-columns: 1.3fr 1fr;
+  grid-template-columns: 1.35fr 1fr;
   gap: 20px;
-  padding: 10px 0 10px 0;
+  padding: 10px 0;
   border-bottom: 1px solid var(--rule-soft);
+  height: 320px;
   min-height: 0;
   overflow: hidden;
 }
@@ -111,21 +117,21 @@ body {
 .lead-text h1 {
   font-family: 'Playfair Display', Georgia, serif;
   font-weight: 900;
-  font-size: 42px;
-  line-height: 1.05;
-  margin: 6px 0 8px 0;
+  font-size: 48px;
+  line-height: 1.02;
+  margin: 5px 0 7px 0;
 }
 .lead-text .deck {
   font-size: 16px;
-  line-height: 1.3;
+  line-height: 1.24;
   color: var(--ink);
 }
 .lead-text ul.facts {
-  margin-top: 7px;
+  margin-top: 5px;
   list-style: none;
   font-family: 'Archivo', sans-serif;
-  font-size: 11.5px;
-  line-height: 1.3;
+  font-size: 13px;
+  line-height: 1.24;
   color: var(--ink-soft);
 }
 .lead-text ul.facts li { padding-left: 13px; position: relative; margin-top: 2px; }
@@ -156,8 +162,9 @@ body {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 20px;
-  padding: 10px 0;
+  padding: 8px 0;
   border-bottom: 1px solid var(--rule-soft);
+  height: 250px;
   min-height: 0;
   overflow: hidden;
 }
@@ -165,17 +172,17 @@ body {
 .card h3 {
   font-family: 'Playfair Display', Georgia, serif;
   font-weight: 900;
-  font-size: 24px;
-  line-height: 1.06;
-  margin: 5px 0 5px 0;
+  font-size: 26px;
+  line-height: 1.05;
+  margin: 4px 0 4px 0;
 }
-.card .deck { font-size: 13px; line-height: 1.26; color: var(--ink); }
+.card .deck { font-size: 13px; line-height: 1.22; color: var(--ink); }
 .card .facts {
-  margin-top: 5px;
+  margin-top: 4px;
   list-style: none;
   font-family: 'Archivo', sans-serif;
-  font-size: 10.5px;
-  line-height: 1.28;
+  font-size: 13px;
+  line-height: 1.22;
   color: var(--ink-soft);
 }
 .card .facts li { padding-left: 12px; position: relative; margin-top: 2px; }
@@ -213,8 +220,9 @@ body {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 14px;
-  padding: 10px 0;
+  padding: 8px 0;
   border-bottom: 1px solid var(--rule-soft);
+  height: 210px;
   min-height: 0;
   overflow: hidden;
 }
@@ -222,54 +230,54 @@ body {
 .brief h4 {
   font-family: 'Archivo', sans-serif;
   font-weight: 800;
-  font-size: 14px;
-  line-height: 1.22;
+  font-size: 18px;
+  line-height: 1.18;
   margin: 6px 0 4px 0;
 }
 .brief p {
   font-family: 'Archivo', sans-serif;
-  font-size: 10.5px;
-  line-height: 1.28;
+  font-size: 13px;
+  line-height: 1.22;
   color: var(--ink-soft);
 }
+
+/* ---------- sport line ---------- */
+.sport {
+  height: 34px;
+  min-height: 0;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  font-family: 'Source Serif 4', Georgia, serif;
+  font-size: 18px;
+  line-height: 1.15;
+  border-bottom: 1px solid var(--rule-soft);
+}
+.sport strong { font-family: 'Archivo', sans-serif; font-size: 13px; letter-spacing: 1.5px; color: var(--accent); margin-right: 8px; }
 
 /* ---------- world strip ---------- */
 .worldstrip {
-  padding: 8px 0 6px 0;
+  height: 46px;
+  min-height: 0;
+  overflow: hidden;
   border-bottom: 3px double var(--rule);
-  min-height: 0;
-  overflow: hidden;
-}
-.worldstrip .strip-title {
-  font-family: 'Archivo', sans-serif;
-  font-size: 10.5px;
-  font-weight: 700;
-  letter-spacing: 2px;
-  text-transform: uppercase;
-  color: var(--ink-soft);
-  margin-bottom: 4px;
-}
-.worldstrip svg { width: 100%; height: 86px; display: block; }
-
-/* ---------- footer ---------- */
-.footer {
-  padding-top: 8px;
   display: flex;
-  flex-direction: column;
-  gap: 5px;
+  align-items: center;
+}
+.worldstrip svg { width: 100%; height: 40px; display: block; }
+
+/* ---------- sources footer ---------- */
+.footer {
+  height: 24px;
   min-height: 0;
   overflow: hidden;
+  display: flex;
+  align-items: center;
 }
-.sport p {
-  font-size: 13.5px;
-  line-height: 1.3;
-}
-.sport .chip { margin-right: 8px; }
 .sources {
   font-family: 'Archivo', sans-serif;
-  font-size: 11px;
-  letter-spacing: 0.6px;
+  font-size: 12px;
+  letter-spacing: 0.4px;
   color: var(--ink-soft);
-  border-top: 1px solid var(--rule-soft);
-  padding-top: 5px;
+  white-space: nowrap;
 }

@@ -17,7 +17,7 @@ let html = readFileSync(join(here, 'page.html'), 'utf8')
   .replace(/\{\{LEAD_FIELD\}\}/g, day.lead.field.toUpperCase())
   .replace(/\{\{LEAD_HEADLINE\}\}/g, day.lead.headline)
   .replace(/\{\{LEAD_DECK\}\}/g, day.lead.deck)
-  .replace(/\{\{LEAD_FACTS\}\}/g, day.lead.facts.map(f => `<li>${f}</li>`).join('\n'))
+  .replace(/\{\{LEAD_FACTS\}\}/g, day.lead.facts.slice(0, 2).map(f => `<li>${f}</li>`).join('\n'))
   .replace(/\{\{LEAD_GRAPHIC_LABEL\}\}/g, day.lead.graphicLabel)
   .replace(/\{\{SECONDS\}\}/g, day.seconds.map((s, i) => `
     <article class="card second" id="second-${i}">
@@ -25,7 +25,7 @@ let html = readFileSync(join(here, 'page.html'), 'utf8')
       <h3>${s.headline}</h3>
       <p class="deck">${s.deck}</p>
       <div class="graphic" id="graphic-${i}"></div>
-      <ul class="facts">${s.facts.map(f => `<li>${f}</li>`).join('')}</ul>
+      <ul class="facts">${s.facts.slice(0, 3).map(f => `<li>${f}</li>`).join('')}</ul>
     </article>`).join('\n'))
   .replace(/\{\{BRIEFS\}\}/g, day.briefs.map(b => `
     <article class="card brief">
@@ -33,11 +33,7 @@ let html = readFileSync(join(here, 'page.html'), 'utf8')
       <h4>${b.headline}</h4>
       <p>${b.text}</p>
     </article>`).join('\n'))
-  .replace(/\{\{SPORT\}\}/g, `
-    <article class="sport">
-      <span class="chip">${day.sport.region} · Sport</span>
-      <p><strong>${day.sport.headline}.</strong> ${day.sport.text}</p>
-    </article>`)
+  .replace(/\{\{SPORT\}\}/g, `<strong>SPORT — TOKYO:</strong> ${day.sport.headline}`)
   .replace(/\{\{SOURCES\}\}/g, `Sources: ${day.sources}`);
 
 const css = readFileSync(join(here, 'style.css'), 'utf8');
@@ -74,6 +70,28 @@ const metrics = await page.evaluate(() => {
   };
 });
 console.log('page metrics', JSON.stringify(metrics, null, 1));
+const guard = await page.evaluate(() => {
+  let maxBottom = 0, maxRight = 0, worst = '';
+  for (const el of document.querySelectorAll('.page *')) {
+    const r = el.getBoundingClientRect();
+    if (r.bottom > maxBottom) { maxBottom = r.bottom; worst = el.className || el.tagName; }
+    if (r.right > maxRight) maxRight = r.right;
+  }
+  return {
+    scrollH: document.body.scrollHeight,
+    scrollW: document.body.scrollWidth,
+    maxBottom: Math.round(maxBottom),
+    maxRight: Math.round(maxRight),
+    worst,
+  };
+});
+console.log('guard', JSON.stringify(guard));
+if (guard.scrollH > 1024 || guard.maxBottom > 1024 || guard.maxRight > 1024 || guard.scrollW > 1024) {
+  console.error(`GUARD FAIL: scrollHeight=${guard.scrollH} maxBottom=${guard.maxBottom} (${guard.worst}) maxRight=${guard.maxRight}`);
+  await browser.close();
+  process.exit(1);
+}
+console.log('guard ok: last element bottom', guard.maxBottom);
 await page.screenshot({ path: join(root, 'entry.png'), type: 'png' });
 await browser.close();
 console.log('wrote entry.png');

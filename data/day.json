@@ -10,9 +10,7 @@
     "deck": "Official results leave the governing coalition one seat short of a majority in the 130-seat House: National 40, ACT 13 and NZ First 12 hold 65, matched by Labour, the Greens, Te Pati Maori and the Opportunity Party. Opportunity leader Qiulae Wong, with 7 MPs, now holds the balance of power.",
     "facts": [
       "130 seats include a 10-seat overhang (6 National, 4 Te Pati Maori)",
-      "National party vote 28.35%, down from 38.1% in 2023",
-      "485,000 special votes counted; recounts may be sought within three working days",
-      "PM Christopher Luxon: negotiations \"may be challenging\"; Labour's Chris Hipkins won the popular vote but has no negotiating power"
+      "National party vote 28.35%, down from 38.1% in 2023; 485,000 special votes counted"
     ],
     "graphicLabel": "65-65: both blocs one short of a majority"
   },
@@ -21,8 +19,8 @@
       "region": "Europe",
       "field": "Economy",
       "country": "France",
-      "headline": "France enters recession as GDP shrinks again",
-      "deck": "GDP fell 0.2% in Q3 (revised from -0.1%) and 0.02% in Q2, after -0.2% in Q1 - two consecutive contractions.",
+      "headline": "France enters recession",
+      "deck": "GDP fell 0.2% in Q3 and 0.02% in Q2, after -0.2% in Q1: two straight contractions.",
       "facts": [
         "10-year borrowing costs passed 5% last month, a 24-year high",
         "Deficit heads for 5.5% of GDP, the highest in the euro area",
@@ -33,8 +31,8 @@
       "region": "Europe",
       "field": "Business",
       "country": "Norse Atlantic",
-      "headline": "Budget airline's Norwegian unit files for bankruptcy",
-      "deck": "The carrier's Norwegian unit filed in Norway's Agder district court on Friday after failing to secure short-term funding; all flights cancelled, ticket sales stopped.",
+      "headline": "Norse Atlantic's Norwegian unit bankrupt",
+      "deck": "Filed in Agder district court on Friday; all flights cancelled, ticket sales stopped.",
       "facts": [
         "Jet fuel up 72% year on year at $155 a barrel (week to 20 November, IATA) after the Iran war began on 28 February",
         "Norse shares closed 85% lower on Wednesday; 700+ flights cancelled since the war began",
@@ -46,26 +44,26 @@
     {
       "region": "South Asia",
       "country": "Bangladesh",
-      "headline": "Clash in Fatullah, Narayanganj: at least 20 injured",
-      "text": "Awami League and BNP groups clashed over local dominance and the brick-kiln business; police fired rubber bullets and tear gas, at least eight detained."
+      "headline": "Narayanganj clash: 20+ injured",
+      "text": "Awami League and BNP groups clashed over the brick-kiln business; rubber bullets and tear gas fired."
     },
     {
       "region": "South Asia",
       "country": "Bangladesh",
-      "headline": "Madaripur processions clash: five hurt, 50+ bombs",
-      "text": "Rival processions met after 8pm in Kalkini; violence ran about two hours, more than 50 crude bombs set off, a motorcycle burned."
+      "headline": "Madaripur clash: 5 hurt, 50+ bombs",
+      "text": "Rival processions met after 8pm in Kalkini; a motorcycle was burned."
     },
     {
       "region": "Southeast Asia",
       "country": "Indonesia",
-      "headline": "Search called off for 14 miners missing in Bogor",
-      "text": "13 died when an unlicensed gold mine flooded in Bogor regency, West Java."
+      "headline": "Bogor mine flood: search called off",
+      "text": "13 died when an unlicensed gold mine flooded in West Java."
     },
     {
       "region": "Americas",
       "country": "Mexico / United States",
-      "headline": "Mexico files formal complaint over DEA tip lines",
-      "text": "Complaint to Washington over anonymous tip lines gathering information on organised crime and on officials."
+      "headline": "Mexico complains over DEA tip lines",
+      "text": "Formal complaint to Washington over anonymous tip lines on officials."
     }
   ],
   "sport": {
