@@ -1,0 +1,6 @@
+# Render iteration notes
+
+1. First render: content was 2140px tall (page scrolled far past 1024); the flex column had no height discipline, so only the masthead + top of the lead were visible in the screenshot. Fix: switched `.page` to a CSS grid with explicit row heights (78/320/320/252/110/1fr) and `overflow:hidden` per section; inlined CSS/JS into the rendered HTML (setContent + relative links silently failed to load the stylesheet).
+2. Second look: lead hemicycle was oversized relative to its 320px row and the 65/65 counts floated oddly; reduced hemicycle viewBox height usage and pinned the graphic to fill its column with the caption fixed at the bottom.
+3. Third look (300px thumb): masthead date and lead headline read, but the world strip pins were crowded on the right and the dotted backdrop was a meaningless sine pattern. Fix: replaced the backdrop with a hand-set coarse land mask (dotted continents) and spread the six region ticks evenly left-to-right (Americas -> Oceania).
+4. Fourth look: brief cards' body text was small; bumped brief headline to 13.5px and trimmed deck/fact text sizes so cards read as cards at 300px; footer pinned to the bottom rows so the sport line and sources line always sit inside the page.

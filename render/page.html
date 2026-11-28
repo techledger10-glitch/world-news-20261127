@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page">
+
+  <header class="masthead">
+    <div class="wordmark">THE WORLD TODAY</div>
+    <div class="dateline">
+      <span>Edition No. 20261127</span>
+      <span class="date">{{DATE}}</span>
+      <span>{{STRAPLINE}}</span>
+    </div>
+  </header>
+
+  <section class="lead">
+    <div class="lead-text">
+      <div class="kicker">{{LEAD_REGION}} · {{LEAD_FIELD}} — <span class="country">{{LEAD_COUNTRY}}</span></div>
+      <h1>{{LEAD_HEADLINE}}</h1>
+      <p class="deck">{{LEAD_DECK}}</p>
+      <ul class="facts">{{LEAD_FACTS}}</ul>
+    </div>
+    <div class="lead-graphic">
+      <svg id="hemicycle" viewBox="0 0 380 258" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" aria-label="Parliament seats"></svg>
+      <div class="glabel">{{LEAD_GRAPHIC_LABEL}}</div>
+    </div>
+  </section>
+
+  <section class="seconds">{{SECONDS}}</section>
+
+  <section class="briefs">{{BRIEFS}}</section>
+
+  <section class="worldstrip">
+    <div class="strip-title">Where the day happened — six regions</div>
+    <svg id="world" viewBox="0 0 972 92" xmlns="http://www.w3.org/2000/svg"></svg>
+  </section>
+
+  <footer class="footer">
+    <div class="sport">{{SPORT}}</div>
+    <div class="sources">{{SOURCES}}</div>
+  </footer>
+
+</div>
+<script src="graphics.js"></script>
+</body>
+</html>

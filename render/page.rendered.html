@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+@font-face {
+  font-family: 'Playfair Display';
+  src: url('fonts/PlayfairDisplay-Bold.ttf') format('truetype');
+  font-weight: 700 900;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Source Serif 4';
+  src: url('fonts/SourceSerif4.ttf') format('truetype');
+  font-weight: 300 900;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Archivo';
+  src: url('fonts/Archivo.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+}
+
+:root {
+  --paper: #f6f1e6;
+  --paper-deep: #efe7d5;
+  --ink: #16130e;
+  --ink-soft: #4a4234;
+  --accent: #7a1420;
+  --rule: #16130e;
+  --rule-soft: rgba(22, 19, 14, 0.35);
+  --gov: #7a1420;
+  --opp: #1d4e89;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html, body {
+  width: 1024px;
+  height: 1024px;
+  overflow: hidden;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: 'Source Serif 4', Georgia, serif;
+  padding: 0;
+}
+
+.page {
+  width: 1024px;
+  height: 1024px;
+  padding: 16px 26px 12px 26px;
+  display: grid;
+  grid-template-rows: 78px 320px 320px 252px 110px 1fr;
+  background: var(--paper);
+  overflow: hidden;
+}
+
+/* ---------- masthead ---------- */
+.masthead { text-align: center; border-bottom: 3px double var(--rule); padding-bottom: 8px; height: 78px; overflow: hidden; }
+.wordmark {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-weight: 900;
+  font-size: 46px;
+  letter-spacing: 5px;
+  line-height: 1;
+}
+.dateline {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  font-family: 'Archivo', sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-top: 6px;
+}
+.dateline .date {
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--accent);
+  letter-spacing: 2px;
+}
+.strap {
+  font-family: 'Archivo', sans-serif;
+  font-size: 13px;
+  color: var(--ink-soft);
+  letter-spacing: 0.4px;
+  margin-top: 3px;
+  font-style: italic;
+}
+
+/* ---------- lead ---------- */
+.lead {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 20px;
+  padding: 10px 0 10px 0;
+  border-bottom: 1px solid var(--rule-soft);
+  min-height: 0;
+  overflow: hidden;
+}
+.lead-text .kicker {
+  font-family: 'Archivo', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: var(--accent);
+  text-transform: uppercase;
+}
+.lead-text .kicker .country { color: var(--ink); }
+.lead-text h1 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-weight: 900;
+  font-size: 42px;
+  line-height: 1.05;
+  margin: 6px 0 8px 0;
+}
+.lead-text .deck {
+  font-size: 16px;
+  line-height: 1.3;
+  color: var(--ink);
+}
+.lead-text ul.facts {
+  margin-top: 7px;
+  list-style: none;
+  font-family: 'Archivo', sans-serif;
+  font-size: 11.5px;
+  line-height: 1.3;
+  color: var(--ink-soft);
+}
+.lead-text ul.facts li { padding-left: 13px; position: relative; margin-top: 2px; }
+.lead-text ul.facts li::before { content: '▪'; position: absolute; left: 0; color: var(--accent); }
+
+.lead-graphic {
+  border-left: 1px solid var(--rule-soft);
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 0;
+  overflow: hidden;
+}
+.lead-graphic .glabel {
+  font-family: 'Archivo', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-align: center;
+  margin-top: 2px;
+  flex: 0 0 auto;
+}
+.lead-graphic svg { width: 100%; flex: 1 1 auto; min-height: 0; display: block; }
+
+/* ---------- seconds ---------- */
+.seconds {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--rule-soft);
+  min-height: 0;
+  overflow: hidden;
+}
+.card { display: flex; flex-direction: column; min-height: 0; overflow: hidden; }
+.card h3 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-weight: 900;
+  font-size: 24px;
+  line-height: 1.06;
+  margin: 5px 0 5px 0;
+}
+.card .deck { font-size: 13px; line-height: 1.26; color: var(--ink); }
+.card .facts {
+  margin-top: 5px;
+  list-style: none;
+  font-family: 'Archivo', sans-serif;
+  font-size: 10.5px;
+  line-height: 1.28;
+  color: var(--ink-soft);
+}
+.card .facts li { padding-left: 12px; position: relative; margin-top: 2px; }
+.card .facts li::before { content: '▪'; position: absolute; left: 0; color: var(--accent); }
+.card-kicker {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+.chip {
+  font-family: 'Archivo', sans-serif;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: #fff;
+  background: var(--ink);
+  padding: 3px 7px;
+  border-radius: 2px;
+  white-space: nowrap;
+}
+.card-country {
+  font-family: 'Archivo', sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+.graphic { margin: 6px 0 2px 0; flex: 0 0 auto; }
+.graphic svg { width: 100%; height: 92px; display: block; }
+
+/* ---------- briefs ---------- */
+.briefs {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--rule-soft);
+  min-height: 0;
+  overflow: hidden;
+}
+.brief { display: flex; flex-direction: column; min-height: 0; overflow: hidden; }
+.brief h4 {
+  font-family: 'Archivo', sans-serif;
+  font-weight: 800;
+  font-size: 14px;
+  line-height: 1.22;
+  margin: 6px 0 4px 0;
+}
+.brief p {
+  font-family: 'Archivo', sans-serif;
+  font-size: 10.5px;
+  line-height: 1.28;
+  color: var(--ink-soft);
+}
+
+/* ---------- world strip ---------- */
+.worldstrip {
+  padding: 8px 0 6px 0;
+  border-bottom: 3px double var(--rule);
+  min-height: 0;
+  overflow: hidden;
+}
+.worldstrip .strip-title {
+  font-family: 'Archivo', sans-serif;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  margin-bottom: 4px;
+}
+.worldstrip svg { width: 100%; height: 86px; display: block; }
+
+/* ---------- footer ---------- */
+.footer {
+  padding-top: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-height: 0;
+  overflow: hidden;
+}
+.sport p {
+  font-size: 13.5px;
+  line-height: 1.3;
+}
+.sport .chip { margin-right: 8px; }
+.sources {
+  font-family: 'Archivo', sans-serif;
+  font-size: 11px;
+  letter-spacing: 0.6px;
+  color: var(--ink-soft);
+  border-top: 1px solid var(--rule-soft);
+  padding-top: 5px;
+}
+
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="masthead">
+    <div class="wordmark">THE WORLD TODAY</div>
+    <div class="dateline">
+      <span>Edition No. 20261127</span>
+      <span class="date">FRIDAY 27 NOVEMBER 2026</span>
+      <span>undefined</span>
+    </div>
+  </header>
+
+  <section class="lead">
+    <div class="lead-text">
+      <div class="kicker">OCEANIA · POLITICS — <span class="country">NEW ZEALAND</span></div>
+      <h1>New Zealand election ends in a 65-65 deadlock</h1>
+      <p class="deck">Official results leave the governing coalition one seat short of a majority in the 130-seat House: National 40, ACT 13 and NZ First 12 hold 65, matched by Labour, the Greens, Te Pati Maori and the Opportunity Party. Opportunity leader Qiulae Wong, with 7 MPs, now holds the balance of power.</p>
+      <ul class="facts"><li>130 seats include a 10-seat overhang (6 National, 4 Te Pati Maori)</li>
+<li>National party vote 28.35%, down from 38.1% in 2023</li>
+<li>485,000 special votes counted; recounts may be sought within three working days</li>
+<li>PM Christopher Luxon: negotiations "may be challenging"; Labour's Chris Hipkins won the popular vote but has no negotiating power</li></ul>
+    </div>
+    <div class="lead-graphic">
+      <svg id="hemicycle" viewBox="0 0 380 258" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" aria-label="Parliament seats"></svg>
+      <div class="glabel">65-65: both blocs one short of a majority</div>
+    </div>
+  </section>
+
+  <section class="seconds">
+    <article class="card second" id="second-0">
+      <div class="card-kicker"><span class="chip">Europe · Economy</span><span class="card-country">France</span></div>
+      <h3>France enters recession as GDP shrinks again</h3>
+      <p class="deck">GDP fell 0.2% in Q3 (revised from -0.1%) and 0.02% in Q2, after -0.2% in Q1 - two consecutive contractions.</p>
+      <div class="graphic" id="graphic-0"></div>
+      <ul class="facts"><li>10-year borrowing costs passed 5% last month, a 24-year high</li><li>Deficit heads for 5.5% of GDP, the highest in the euro area</li><li>94,400 salaried jobs lost over the year (109,000 in the private sector)</li></ul>
+    </article>
+
+    <article class="card second" id="second-1">
+      <div class="card-kicker"><span class="chip">Europe · Business</span><span class="card-country">Norse Atlantic</span></div>
+      <h3>Budget airline's Norwegian unit files for bankruptcy</h3>
+      <p class="deck">The carrier's Norwegian unit filed in Norway's Agder district court on Friday after failing to secure short-term funding; all flights cancelled, ticket sales stopped.</p>
+      <div class="graphic" id="graphic-1"></div>
+      <ul class="facts"><li>Jet fuel up 72% year on year at $155 a barrel (week to 20 November, IATA) after the Iran war began on 28 February</li><li>Norse shares closed 85% lower on Wednesday; 700+ flights cancelled since the war began</li><li>CEO Eivind Roald: "We are deeply sorry for the impact this has on our passengers, employees and partners."</li></ul>
+    </article></section>
+
+  <section class="briefs">
+    <article class="card brief">
+      <div class="card-kicker"><span class="chip">South Asia</span><span class="card-country">Bangladesh</span></div>
+      <h4>Clash in Fatullah, Narayanganj: at least 20 injured</h4>
+      <p>Awami League and BNP groups clashed over local dominance and the brick-kiln business; police fired rubber bullets and tear gas, at least eight detained.</p>
+    </article>
+
+    <article class="card brief">
+      <div class="card-kicker"><span class="chip">South Asia</span><span class="card-country">Bangladesh</span></div>
+      <h4>Madaripur processions clash: five hurt, 50+ bombs</h4>
+      <p>Rival processions met after 8pm in Kalkini; violence ran about two hours, more than 50 crude bombs set off, a motorcycle burned.</p>
+    </article>
+
+    <article class="card brief">
+      <div class="card-kicker"><span class="chip">Southeast Asia</span><span class="card-country">Indonesia</span></div>
+      <h4>Search called off for 14 miners missing in Bogor</h4>
+      <p>13 died when an unlicensed gold mine flooded in Bogor regency, West Java.</p>
+    </article>
+
+    <article class="card brief">
+      <div class="card-kicker"><span class="chip">Americas</span><span class="card-country">Mexico / United States</span></div>
+      <h4>Mexico files formal complaint over DEA tip lines</h4>
+      <p>Complaint to Washington over anonymous tip lines gathering information on organised crime and on officials.</p>
+    </article></section>
+
+  <section class="worldstrip">
+    <div class="strip-title">Where the day happened — six regions</div>
+    <svg id="world" viewBox="0 0 972 92" xmlns="http://www.w3.org/2000/svg"></svg>
+  </section>
+
+  <footer class="footer">
+    <div class="sport">
+    <article class="sport">
+      <span class="chip">Asia · Sport</span>
+      <p><strong>Malinin sets short-programme world record of 114.81 at the NHK Trophy in Tokyo.</strong> The American beat Nathan Chen's 113.97 from the 2022 Beijing Olympics.</p>
+    </article></div>
+    <div class="sources">Sources: BBC News, RNZ, CNBC, The Daily Star, The Business Standard, AFP, Reuters, France 24</div>
+  </footer>
+
+</div>
+<script>
+/* Dev-time graphics for the front page. Deterministic: no randomness. */
+(function () {
+  const NS = 'http://www.w3.org/2000/svg';
+  const GOV = '#7a1420', OPP = '#1d4e89', NEUTRAL = '#b9ad97', INK = '#16130e', SOFT = '#4a4234';
+
+  function el(name, attrs, parent) {
+    const e = document.createElementNS(NS, name);
+    for (const k in attrs) e.setAttribute(k, attrs[k]);
+    if (parent) parent.appendChild(e);
+    return e;
+  }
+  function text(parent, x, y, str, attrs) {
+    const t = el('text', Object.assign({ x, y, 'font-family': 'Archivo, sans-serif' }, attrs), parent);
+    t.textContent = str;
+    return t;
+  }
+
+  /* ---- Hemicycle: 130 seats, 65 gov (accent) left/centre, 65 opp (blue) right ---- */
+  (function hemicycle() {
+    const svg = document.getElementById('hemicycle');
+    if (!svg) return;
+    const cx = 190, cy = 226;
+    const rowsDef = [14, 18, 22, 24, 26, 26]; // 130 seats
+    let seat = 0;
+    const r0 = 92;
+    rowsDef.forEach((n, ri) => {
+      const r = r0 + ri * 21;
+      for (let i = 0; i < n; i++) {
+        const a = Math.PI * (1 - i / (n - 1)); // 180..0 degrees
+        const x = cx + r * Math.cos(a);
+        const y = cy - r * Math.sin(a);
+        const bloc = seat < 65 ? GOV : OPP;
+        el('circle', { cx: x.toFixed(1), cy: y.toFixed(1), r: 6.2, fill: bloc, stroke: '#f6f1e6', 'stroke-width': 1.4 }, svg);
+        seat++;
+      }
+    });
+    // big counts above each half
+    text(svg, cx - 62, 40, '65', { 'text-anchor': 'middle', 'font-size': 34, 'font-weight': 800, fill: GOV });
+    text(svg, cx + 62, 40, '65', { 'text-anchor': 'middle', 'font-size': 34, 'font-weight': 800, fill: OPP });
+    text(svg, cx - 62, 58, 'GOVT 40+13+12', { 'text-anchor': 'middle', 'font-size': 10, 'font-weight': 700, fill: GOV, 'letter-spacing': '0.5' });
+    text(svg, cx + 62, 58, 'OPPOSITION', { 'text-anchor': 'middle', 'font-size': 10, 'font-weight': 700, fill: OPP, 'letter-spacing': '0.5' });
+    // legend
+    el('rect', { x: 52, y: 232, width: 10, height: 10, fill: GOV }, svg);
+    text(svg, 66, 241, 'Governing bloc 65', { 'font-size': 11.5, fill: INK });
+    el('rect', { x: 216, y: 232, width: 10, height: 10, fill: OPP }, svg);
+    text(svg, 230, 241, 'Opposition 65', { 'font-size': 11.5, fill: INK });
+    text(svg, cx, 248, 'MAJORITY = 66 SEATS', { 'text-anchor': 'middle', 'font-size': 11.5, 'font-weight': 800, fill: SOFT, 'letter-spacing': '1' });
+  })();
+
+  /* ---- France GDP bars ---- */
+  (function france() {
+    const g = document.getElementById('graphic-0');
+    if (!g) return;
+    const svg = el('svg', { viewBox: '0 0 440 96', preserveAspectRatio: 'none', xmlns: NS }, g);
+    const data = [['Q1', -0.2], ['Q2', -0.02], ['Q3', -0.2]];
+    const maxAbs = 0.25, baseY = 66, scale = 56 / maxAbs;
+    el('line', { x1: 30, y1: baseY, x2: 425, y2: baseY, stroke: INK, 'stroke-width': 1.5 }, svg);
+    const bw = 84, gap = (400 - 3 * bw) / 2;
+    data.forEach((d, i) => {
+      const x = 45 + i * (bw + gap);
+      const h = Math.abs(d[1]) * scale;
+      el('rect', { x, y: baseY - h, width: bw, height: h, fill: GOV }, svg);
+      text(svg, x + bw / 2, baseY - h - 8, d[1].toFixed(2) + '%', { 'text-anchor': 'middle', 'font-size': 17, 'font-weight': 800, fill: INK });
+      text(svg, x + bw / 2, baseY + 16, d[0] + ' 2026', { 'text-anchor': 'middle', 'font-size': 12.5, 'font-weight': 600, fill: SOFT });
+    });
+    text(svg, 30, 20, 'GDP change per quarter', { 'font-size': 12, 'font-weight': 700, fill: SOFT, 'letter-spacing': '1' });
+  })();
+
+  /* ---- Norse Atlantic fuel line ---- */
+  (function norse() {
+    const g = document.getElementById('graphic-1');
+    if (!g) return;
+    const svg = el('svg', { viewBox: '0 0 440 96', preserveAspectRatio: 'none', xmlns: NS }, g);
+    // stylised jet-fuel price climb to $155/bbl
+    const pts = [[40, 76], [110, 70], [180, 65], [250, 50], [320, 36], [400, 16]];
+    const d = 'M' + pts.map(p => p.join(' ')).join(' L ');
+    el('path', { d, fill: 'none', stroke: GOV, 'stroke-width': 3.5, 'stroke-linejoin': 'round' }, svg);
+    pts.forEach(p => el('circle', { cx: p[0], cy: p[1], r: 3.4, fill: INK }, svg));
+    text(svg, 400, 12, '$155/bbl', { 'text-anchor': 'end', 'font-size': 18, 'font-weight': 800, fill: GOV });
+    text(svg, 40, 16, 'Jet fuel, week to 20 Nov (IATA)', { 'font-size': 11.5, 'font-weight': 700, fill: SOFT, 'letter-spacing': '1' });
+    text(svg, 40, 92, '+72% year on year', { 'font-size': 16, 'font-weight': 800, fill: INK });
+    text(svg, 220, 92, 'shares -85% on Wednesday', { 'font-size': 12, fill: SOFT });
+  })();
+
+  /* ---- World strip: abstract dotted map with region ticks and pins ---- */
+  (function world() {
+    const svg = document.getElementById('world');
+    if (!svg) return;
+    const regions = [
+      { name: 'AMERICAS', x: 100, pins: ['MX-US'] },
+      { name: 'EUROPE', x: 380, pins: ['FR', 'NO'] },
+      { name: 'SOUTH ASIA', x: 545, pins: ['BD', 'BD'] },
+      { name: 'S.E. ASIA', x: 680, pins: ['ID'] },
+      { name: 'ASIA', x: 795, pins: ['JP'] },
+      { name: 'OCEANIA', x: 900, pins: ['NZ'] },
+    ];
+    // dotted backdrop suggesting a world map, drawn from a coarse land mask
+    // (rows of 60 cells; 1 = land dot). Deterministic, hand-set.
+    const land = [
+      '..........####..............######..####################..........',
+      '....###############.........#########################..#####.....',
+      '..###################......##########################...###.....',
+      '..####################....###########################....##.....',
+      '...#################......####..####################.....#......',
+    ];
+    for (let j = 0; j < land.length; j++) {
+      for (let i = 0; i < land[j].length; i++) {
+        if (land[j][i] === '#') {
+          el('circle', { cx: 30 + i * 16, cy: 16 + j * 11, r: 1.8, fill: 'rgba(22,19,14,0.20)' }, svg);
+        }
+      }
+    }
+    regions.forEach((r) => {
+      el('line', { x1: r.x, y1: 6, x2: r.x, y2: 62, stroke: 'rgba(22,19,14,0.4)', 'stroke-width': 1 }, svg);
+      el('circle', { cx: r.x, cy: 10, r: 4.5, fill: GOV }, svg);
+      text(svg, r.x, 80, r.name, { 'text-anchor': 'middle', 'font-size': 11, 'font-weight': 800, fill: INK, 'letter-spacing': '0.8' });
+      r.pins.forEach((p, i) => {
+        text(svg, r.x - (r.pins.length - 1) * 13 + i * 26, 28, p, { 'text-anchor': 'middle', 'font-size': 9.5, 'font-weight': 700, fill: GOV });
+      });
+    });
+  })();
+})();
+
+</script>
+</body>
+</html>
