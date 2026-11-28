@@ -30,7 +30,7 @@ let html = readFileSync(join(here, 'page.html'), 'utf8')
     </article>`).join('\n'))
   .replace(/\{\{BRIEFS\}\}/g, day.briefs.map(b => `
     <article class="card brief">
-      <div class="card-kicker"><span class="chip">${b.region}</span><span class="status">${b.status}</span><span class="card-country">${b.country}</span></div>
+      <div class="card-kicker"><span class="chip">${b.region}</span><span class="card-country">${b.country}</span></div>
       <h4>${b.headline}</h4>
       <p>${b.text}</p>
     </article>`).join('\n'))
