@@ -38,44 +38,6 @@
     // so it can use the full panel width on one line and never clip.
   })();
 
-  /* ---- France GDP bars ---- */
-  (function france() {
-    const g = document.getElementById('graphic-0');
-    if (!g) return;
-    const svg = el('svg', { viewBox: '0 0 440 96', preserveAspectRatio: 'none', xmlns: NS }, g);
-    const data = [['Q1', -0.2], ['Q2', -0.02], ['Q3', -0.2]];
-    text(svg, 30, 14, 'GDP, % CHANGE PER QUARTER', { 'font-size': 11, 'font-weight': 700, fill: SOFT, 'letter-spacing': '1' });
-    const maxAbs = 0.25, baseY = 72, scale = 44 / maxAbs;
-    el('line', { x1: 30, y1: baseY, x2: 425, y2: baseY, stroke: INK, 'stroke-width': 1.5 }, svg);
-    const bw = 84, gap = (400 - 3 * bw) / 2;
-    data.forEach((d, i) => {
-      const x = 45 + i * (bw + gap);
-      const h = Math.abs(d[1]) * scale;
-      el('rect', { x, y: baseY - h, width: bw, height: h, fill: GOV }, svg);
-      // value label ABOVE the bar with a gap; never red-on-red
-      const above = h < 20;
-      text(svg, x + bw / 2, above ? baseY - h - 7 : baseY - h - 7,
-        d[1].toFixed(2) + '%',
-        { 'text-anchor': 'middle', 'font-size': 15, 'font-weight': 800, fill: INK });
-      text(svg, x + bw / 2, baseY + 17, d[0] + ' 2026', { 'text-anchor': 'middle', 'font-size': 12.5, 'font-weight': 600, fill: SOFT });
-    });
-  })();
-
-  /* ---- Norse Atlantic fuel line ---- */
-  (function norse() {
-    const g = document.getElementById('graphic-1');
-    if (!g) return;
-    const svg = el('svg', { viewBox: '0 0 440 96', preserveAspectRatio: 'none', xmlns: NS }, g);
-    // stylised jet-fuel price climb to $155/bbl
-    text(svg, 30, 14, 'JET FUEL, WEEK TO 20 NOV (IATA)', { 'font-size': 11, 'font-weight': 700, fill: SOFT, 'letter-spacing': '1' });
-    const pts = [[40, 70], [110, 64], [180, 59], [250, 46], [320, 34], [395, 24]];
-    const d = 'M' + pts.map(p => p.join(' ')).join(' L ');
-    el('path', { d, fill: 'none', stroke: GOV, 'stroke-width': 3.5, 'stroke-linejoin': 'round' }, svg);
-    pts.forEach(p => el('circle', { cx: p[0], cy: p[1], r: 3.2, fill: INK }, svg));
-    text(svg, 395, 14, '$155/BBL', { 'text-anchor': 'end', 'font-size': 14, 'font-weight': 800, fill: GOV });
-    text(svg, 30, 92, '+72% YEAR ON YEAR', { 'font-size': 13.5, 'font-weight': 800, fill: INK });
-  })();
-
   /* ---- Footer band line 1: six region dots with story counts ---- */
   (function regions() {
     const host = document.getElementById('regions');

@@ -32,7 +32,7 @@ let html = readFileSync(join(here, 'page.html'), 'utf8')
       <div class="card-kicker"><span class="chip">${s.region} · ${s.field}</span><span class="status">${s.status}</span><span class="card-country">${s.country}</span></div>
       <h3>${s.headline}</h3>
       <p class="deck">${s.deck}</p>
-      <div class="graphic" id="graphic-${i}"></div>
+      <div class="graphic stamp-wrap"><span class="stamp">${s.stamp}</span></div>
       <ul class="facts">${s.facts.slice(0, 2).map(f => `<li>${f}</li>`).join('')}</ul>
     </article>`).join('\n'))
   .replace(/\{\{BRIEFS\}\}/g, day.briefs.map(b => `
@@ -41,6 +41,8 @@ let html = readFileSync(join(here, 'page.html'), 'utf8')
       <h4>${b.headline}</h4>
       <p>${b.text}</p>
     </article>`).join('\n'))
+  .replace(/\{\{NUMBERS\}\}/g, day.numbers.map(n => `
+      <div class="num"><div class="num-figure">${n.figure}</div><div class="num-label">${n.label}</div></div>`).join('\n'))
   .replace(/\{\{SPORT\}\}/g, `<strong>SPORT — TOKYO:</strong> ${day.sport.headline}`)
   .replace(/\{\{SOURCES\}\}/g, `Sources: ${day.sources}`);
 

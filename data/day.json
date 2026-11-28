@@ -6,75 +6,78 @@
     "region": "Oceania",
     "field": "Politics",
     "country": "New Zealand",
+    "status": "OFFICIAL",
     "headline": "New Zealand election ends in a 65-65 deadlock",
-    "deck": "Official results leave the governing coalition one seat short of a majority in the 130-seat House: National 40, ACT 13 and NZ First 12 hold 65, matched by the other four parties. Opportunity leader Qiulae Wong, with 7 MPs, now holds the balance.",
+    "deck": "Final results leave the National-led coalition on 65 of 130 seats, one short of a majority, after special votes cost it two electorates, one of them an overhang. The Opportunity Party, on 6.1% and seven seats, now decides who governs.",
     "facts": [
-      "130 seats include a 10-seat overhang (6 National, 4 Te Pati Maori)",
-      "National 28.35% of the party vote, from 38.1% in 2023; 485,000 special votes"
-    ],
-    "graphicLabel": "65-65: both blocs one short of the 66-seat majority",
-    "status": "OFFICIAL"
+      "130-seat House with a 10-seat overhang, a first for MMP",
+      "Qiulae Wong's Opportunity is the first new party in Parliament since 2011"
+    ]
   },
   "seconds": [
     {
       "region": "Europe",
       "field": "Economy",
       "country": "France",
-      "headline": "France enters recession",
       "status": "OFFICIAL",
-      "deck": "GDP fell 0.2% in Q3 and 0.02% in Q2, after -0.2% in Q1: two straight contractions.",
+      "stamp": "RECESSION",
+      "headline": "France enters recession",
+      "deck": "Two consecutive quarters of contraction put France into recession, official figures showed on Friday.",
       "facts": [
-        "10-year borrowing costs passed 5% last month, a 24-year high",
-        "Deficit heads for 5.5% of GDP, highest in the euro area"
+        "A second quarter in a row of contraction",
+        "Confirmed on Friday 27 November"
       ]
     },
     {
       "region": "Europe",
       "field": "Business",
       "country": "Norse Atlantic",
-      "headline": "Norse Atlantic unit bankrupt",
       "status": "OFFICIAL",
-      "deck": "Filed in Agder district court on Friday; all flights cancelled, ticket sales stopped.",
+      "stamp": "GROUNDED",
+      "headline": "Norse Atlantic unit bankrupt",
+      "deck": "Its Norwegian operating subsidiary filed for bankruptcy after failing to secure short-term funding amid rising fuel costs, cancelling all flights and suspending ticket sales.",
       "facts": [
-        "Jet fuel $155 a barrel, week to 20 Nov (IATA), after the Iran war began on 28 February",
-        "Shares closed 85% lower on Wednesday; 700+ flights cancelled since the war began"
+        "Every flight cancelled; ticket sales suspended",
+        "As fuel costs rise in the Iran war fuel crisis"
       ]
     }
   ],
   "briefs": [
     {
-      "region": "South Asia",
       "country": "Bangladesh",
       "icon": "ballot",
       "headline": "Narayanganj clash: 20+ injured",
       "text": "AL and BNP groups clashed; rubber bullets, tear gas."
     },
     {
-      "region": "South Asia",
       "country": "Bangladesh",
       "icon": "bomb",
       "headline": "Madaripur clash: 5 hurt, 50+ bombs",
-      "text": "Rival processions met after 8pm in Kalkini."
+      "text": "Rival processions clashed in Kalkini; a motorcycle was burned."
     },
     {
-      "region": "Southeast Asia",
       "country": "Indonesia",
       "icon": "flood",
       "headline": "Bogor mine flood: search called off",
       "text": "13 died in an unlicensed gold mine flood."
     },
     {
-      "region": "Americas",
       "country": "Mexico / US",
       "icon": "flags",
       "headline": "Mexico complains over DEA tip lines",
       "text": "Formal complaint to Washington over tip lines."
     }
   ],
+  "numbers": [
+    { "figure": "65-65", "label": "the House, deadlocked" },
+    { "figure": "10", "label": "overhang seats, a first for MMP" },
+    { "figure": "7", "label": "Opportunity seats, on 6.1%" },
+    { "figure": "20", "label": "injured at Narayanganj" },
+    { "figure": "50+", "label": "crude bombs at Madaripur" },
+    { "figure": "114.81", "label": "Malinin's world record" }
+  ],
   "sport": {
-    "region": "Asia",
-    "headline": "Malinin sets short-programme world record of 114.81 at the NHK Trophy in Tokyo",
-    "text": "The American beat Nathan Chen's 113.97 from the 2022 Beijing Olympics."
+    "headline": "Ilia Malinin sets a short-programme world record of 114.81 at the NHK Trophy in Tokyo, beating Nathan Chen's 113.97 from Beijing 2022"
   },
   "sources": "BBC News, RNZ, CNBC, The Daily Star, The Business Standard, AFP, Reuters, France 24"
 }
