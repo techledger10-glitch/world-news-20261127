@@ -140,6 +140,7 @@ body {
 .lead-graphic {
   border-left: 1px solid var(--rule-soft);
   padding-left: 18px;
+  padding-right: 6px;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -148,7 +149,7 @@ body {
 }
 .lead-graphic .glabel {
   font-family: 'Archivo', sans-serif;
-  font-size: 15px;
+  font-size: 16px;
   font-weight: 800;
   text-align: left;
   margin-top: 2px;
