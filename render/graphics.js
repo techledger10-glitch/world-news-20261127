@@ -19,7 +19,7 @@
   (function hemicycle() {
     const svg = document.getElementById('hemicycle');
     if (!svg) return;
-    const cx = 190, cy = 212;
+    const cx = 190, cy = 232;
     const rowsDef = [14, 18, 22, 24, 26, 26]; // 130 seats
     let seat = 0;
     const r0 = 64;
@@ -34,12 +34,8 @@
         seat++;
       }
     });
-    // one caption line under the arc + a small bloc legend; nothing overlaps the dots
-    text(svg, cx, 246, '65-65: both blocs one seat short of a 66-seat majority', { 'text-anchor': 'middle', 'font-size': 13, 'font-weight': 800, fill: INK });
-    el('rect', { x: 88, y: 254, width: 9, height: 9, fill: GOV }, svg);
-    text(svg, 101, 262, 'Govt 40+13+12 = 65', { 'font-size': 10, fill: INK });
-    el('rect', { x: 222, y: 254, width: 9, height: 9, fill: OPP }, svg);
-    text(svg, 235, 262, 'Opposition = 65', { 'font-size': 10, fill: INK });
+    // caption lives in the HTML label under this svg (see page.html), not in the svg,
+    // so it can use the full panel width on one line and never clip.
   })();
 
   /* ---- France GDP bars ---- */
@@ -78,7 +74,6 @@
     pts.forEach(p => el('circle', { cx: p[0], cy: p[1], r: 3.2, fill: INK }, svg));
     text(svg, 395, 14, '$155/BBL', { 'text-anchor': 'end', 'font-size': 14, 'font-weight': 800, fill: GOV });
     text(svg, 30, 92, '+72% YEAR ON YEAR', { 'font-size': 13.5, 'font-weight': 800, fill: INK });
-    text(svg, 200, 92, 'SHARES -85% ON WEDNESDAY', { 'font-size': 11, 'font-weight': 700, fill: SOFT });
   })();
 
   /* ---- World strip: abstract dotted map with region ticks and pins ---- */

@@ -25,7 +25,7 @@ let html = readFileSync(join(here, 'page.html'), 'utf8')
       <h3>${s.headline}</h3>
       <p class="deck">${s.deck}</p>
       <div class="graphic" id="graphic-${i}"></div>
-      <ul class="facts">${s.facts.slice(0, 3).map(f => `<li>${f}</li>`).join('')}</ul>
+      <ul class="facts">${s.facts.slice(0, 2).map(f => `<li>${f}</li>`).join('')}</ul>
     </article>`).join('\n'))
   .replace(/\{\{BRIEFS\}\}/g, day.briefs.map(b => `
     <article class="card brief">

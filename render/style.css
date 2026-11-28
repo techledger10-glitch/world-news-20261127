@@ -148,13 +148,30 @@ body {
 }
 .lead-graphic .glabel {
   font-family: 'Archivo', sans-serif;
-  font-size: 13px;
-  font-weight: 700;
-  letter-spacing: 0.5px;
-  text-align: center;
+  font-size: 14px;
+  font-weight: 800;
+  text-align: left;
   margin-top: 2px;
   flex: 0 0 auto;
+  white-space: nowrap;
 }
+.lead-graphic .glegend {
+  font-family: 'Archivo', sans-serif;
+  font-size: 12px;
+  color: var(--ink-soft);
+  text-align: left;
+  margin-top: 3px;
+  flex: 0 0 auto;
+  white-space: nowrap;
+}
+.lead-graphic .glegend .sw {
+  display: inline-block;
+  width: 10px; height: 10px;
+  margin: 0 5px 0 10px;
+  vertical-align: -1px;
+}
+.lead-graphic .glegend .sw.gov { background: var(--gov); }
+.lead-graphic .glegend .sw.opp { background: var(--opp); }
 .lead-graphic svg { width: 100%; flex: 1 1 auto; min-height: 0; display: block; }
 
 /* ---------- seconds ---------- */

@@ -1,13 +1,13 @@
 {
   "date": "Friday 27 November 2026",
   "dateShort": "27.11.2026",
-  "strapline": "One day, one page: nine reports from six regions and six fields",
+  "strapline": "One day, one page: eight reports from six regions",
   "lead": {
     "region": "Oceania",
     "field": "Politics",
     "country": "New Zealand",
     "headline": "New Zealand election ends in a 65-65 deadlock",
-    "deck": "Official results leave the governing coalition one seat short of a majority in the 130-seat House: National 40, ACT 13 and NZ First 12 hold 65, matched by Labour, the Greens, Te Pati Maori and the Opportunity Party. Opportunity leader Qiulae Wong, with 7 MPs, now holds the balance of power.",
+    "deck": "Official results leave the governing coalition one seat short of a majority in the 130-seat House: National 40, ACT 13 and NZ First 12 hold 65, matched by the other four parties. Opportunity leader Qiulae Wong, with 7 MPs, now holds the balance.",
     "facts": [
       "130 seats include a 10-seat overhang (6 National, 4 Te Pati Maori)",
       "National party vote 28.35%, down from 38.1% in 2023; 485,000 special votes counted"
@@ -23,8 +23,7 @@
       "deck": "GDP fell 0.2% in Q3 and 0.02% in Q2, after -0.2% in Q1: two straight contractions.",
       "facts": [
         "10-year borrowing costs passed 5% last month, a 24-year high",
-        "Deficit heads for 5.5% of GDP, the highest in the euro area",
-        "94,400 salaried jobs lost over the year (109,000 in the private sector)"
+        "Deficit heads for 5.5% of GDP, highest in the euro area; 94,400 salaried jobs lost over the year"
       ]
     },
     {
@@ -34,9 +33,8 @@
       "headline": "Norse Atlantic's Norwegian unit bankrupt",
       "deck": "Filed in Agder district court on Friday; all flights cancelled, ticket sales stopped.",
       "facts": [
-        "Jet fuel up 72% year on year at $155 a barrel (week to 20 November, IATA) after the Iran war began on 28 February",
-        "Norse shares closed 85% lower on Wednesday; 700+ flights cancelled since the war began",
-        "CEO Eivind Roald: \"We are deeply sorry for the impact this has on our passengers, employees and partners.\""
+        "Jet fuel $155 a barrel, week to 20 Nov (IATA), after the Iran war began on 28 February",
+        "Shares closed 85% lower on Wednesday; 700+ flights cancelled since the war began"
       ]
     }
   ],
@@ -45,25 +43,25 @@
       "region": "South Asia",
       "country": "Bangladesh",
       "headline": "Narayanganj clash: 20+ injured",
-      "text": "Awami League and BNP groups clashed over the brick-kiln business; rubber bullets and tear gas fired."
+      "text": "AL and BNP groups clashed; rubber bullets, tear gas."
     },
     {
       "region": "South Asia",
       "country": "Bangladesh",
       "headline": "Madaripur clash: 5 hurt, 50+ bombs",
-      "text": "Rival processions met after 8pm in Kalkini; a motorcycle was burned."
+      "text": "Rival processions met after 8pm in Kalkini."
     },
     {
       "region": "Southeast Asia",
       "country": "Indonesia",
       "headline": "Bogor mine flood: search called off",
-      "text": "13 died when an unlicensed gold mine flooded in West Java."
+      "text": "13 died in an unlicensed gold mine flood."
     },
     {
       "region": "Americas",
       "country": "Mexico / United States",
       "headline": "Mexico complains over DEA tip lines",
-      "text": "Formal complaint to Washington over anonymous tip lines on officials."
+      "text": "Formal complaint to Washington over tip lines."
     }
   ],
   "sport": {
