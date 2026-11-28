@@ -47,13 +47,13 @@
       "country": "Bangladesh",
       "icon": "ballot",
       "headline": "Narayanganj clash: 20+ injured",
-      "text": "AL and BNP groups clashed; rubber bullets, tear gas."
+      "text": "Police fired rubber bullets and tear gas."
     },
     {
       "country": "Bangladesh",
       "icon": "bomb",
       "headline": "Madaripur clash: 5 hurt, 50+ bombs",
-      "text": "Rival processions clashed in Kalkini; more than 50 crude bombs went off."
+      "text": "More than 50 crude bombs went off."
     },
     {
       "country": "Indonesia",
@@ -65,16 +65,34 @@
       "country": "Mexico / US",
       "icon": "flags",
       "headline": "Mexico complains over DEA tip lines",
-      "text": "Formal complaint to Washington over tip lines."
+      "text": "A formal complaint to Washington over tip lines."
     }
   ],
   "numbers": [
-    { "figure": "65-65", "label": "the House, deadlocked" },
-    { "figure": "10", "label": "overhang seats, a first for MMP" },
-    { "figure": "7", "label": "Opportunity seats, on 6.1%" },
-    { "figure": "20", "label": "injured at Narayanganj" },
-    { "figure": "50+", "label": "crude bombs at Madaripur" },
-    { "figure": "114.81", "label": "Malinin's world record" }
+    {
+      "figure": "65-65",
+      "label": "the House, deadlocked"
+    },
+    {
+      "figure": "10",
+      "label": "overhang seats, a first for MMP"
+    },
+    {
+      "figure": "7",
+      "label": "Opportunity seats, on 6.1%"
+    },
+    {
+      "figure": "20",
+      "label": "injured at Narayanganj"
+    },
+    {
+      "figure": "50+",
+      "label": "crude bombs at Madaripur"
+    },
+    {
+      "figure": "114.81",
+      "label": "Malinin's world record"
+    }
   ],
   "sport": {
     "headline": "Malinin sets a short-programme world record of 114.81"

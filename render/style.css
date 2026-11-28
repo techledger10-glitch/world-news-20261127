@@ -49,7 +49,7 @@ body {
   height: 1024px;
   padding: 0 26px;
   display: grid;
-  grid-template-rows: 128px 280px 240px 220px 68px 34px 42px 12px;
+  grid-template-rows: 128px 274px 232px 212px 84px 34px 42px 16px;
   background: var(--paper);
   overflow: hidden;
 }
@@ -102,7 +102,7 @@ body {
   gap: 20px;
   padding: 10px 0;
   border-bottom: 1px solid var(--rule-soft);
-  height: 280px;
+  height: 274px;
   min-height: 0;
   overflow: hidden;
 }
@@ -183,7 +183,7 @@ body {
   gap: 20px;
   padding: 8px 0;
   border-bottom: 1px solid var(--rule-soft);
-  height: 240px;
+  height: 232px;
   min-height: 0;
   overflow: hidden;
 }
@@ -267,7 +267,8 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  height: 59px;
+  flex: 1 1 auto;
+  min-height: 0;
 }
 .stamp {
   font-family: 'Playfair Display', Georgia, serif;
@@ -284,7 +285,7 @@ body {
 
 /* ---------- the day in numbers ---------- */
 .numbers {
-  height: 68px;
+  height: 84px;
   min-height: 0;
   overflow: hidden;
   border-top: 1px solid var(--rule-soft);
@@ -306,22 +307,22 @@ body {
 .numbers-row {
   display: grid;
   grid-template-columns: repeat(6, 1fr);
-  gap: 8px;
+  gap: 14px;
 }
 .num { text-align: center; min-width: 0; }
 .num-figure {
   font-family: 'Playfair Display', Georgia, serif;
   font-weight: 900;
-  font-size: 30px;
+  font-size: 42px;
   line-height: 1;
   color: var(--ink);
 }
 .num-label {
   font-family: 'Archivo', sans-serif;
-  font-size: 9px;
+  font-size: 11.5px;
   line-height: 1.15;
   color: var(--ink-soft);
-  margin-top: 2px;
+  margin-top: 3px;
 }
 
 /* ---------- briefs ---------- */
@@ -331,22 +332,22 @@ body {
   gap: 14px;
   padding: 8px 0;
   border-bottom: 1px solid var(--rule-soft);
-  height: 220px;
+  height: 216px;
   min-height: 0;
   overflow: hidden;
 }
-.brief { display: flex; flex-direction: column; min-height: 0; overflow: hidden; }
+.brief { display: flex; flex-direction: column; min-height: 0; overflow: hidden; padding-top: 4px; align-items: flex-start; text-align: left; }
 .brief h4 {
   font-family: 'Archivo', sans-serif;
   font-weight: 800;
-  font-size: 25px;
-  line-height: 1.12;
+  font-size: 27px;
+  line-height: 1.1;
   margin: 8px 0 6px 0;
 }
 .brief p {
   font-family: 'Archivo', sans-serif;
-  font-size: 14px;
-  line-height: 1.25;
+  font-size: 15px;
+  line-height: 1.22;
   color: var(--ink-soft);
 }
 
@@ -409,7 +410,7 @@ body {
 
 /* ---------- sources footer ---------- */
 .footer {
-  height: 12px;
+  height: 16px;
   min-height: 0;
   overflow: hidden;
   display: flex;
