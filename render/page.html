@@ -15,14 +15,14 @@
 
   <section class="lead">
     <div class="lead-text">
-      <div class="kicker">{{LEAD_REGION}} · {{LEAD_FIELD}} — <span class="country">{{LEAD_COUNTRY}}</span></div>
+      <div class="kicker">{{LEAD_REGION}} · {{LEAD_FIELD}} — <span class="country">{{LEAD_COUNTRY}}</span> <span class="status">{{LEAD_STATUS}}</span></div>
       <h1>{{LEAD_HEADLINE}}</h1>
       <p class="deck">{{LEAD_DECK}}</p>
       <ul class="facts">{{LEAD_FACTS}}</ul>
     </div>
     <div class="lead-graphic">
       <svg id="hemicycle" viewBox="0 0 380 240" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" aria-label="Parliament seats"></svg>
-      <div class="glabel">65-65: both blocs one seat short of a 66-seat majority</div>
+      <div class="glabel">{{LEAD_GRAPHIC_LABEL}}</div>
       <div class="glegend"><span class="sw gov"></span>Govt 40+13+12 = 65 <span class="sw opp"></span>Opposition = 65</div>
     </div>
   </section>
@@ -34,7 +34,8 @@
   <div class="sport">{{SPORT}}</div>
 
   <section class="worldstrip">
-    <svg id="world" viewBox="0 0 972 40" xmlns="http://www.w3.org/2000/svg"></svg>
+    <div class="strip-line1">WHERE IT HAPPENED:<span id="regions"></span></div>
+    <div class="strip-line2">DATE CHECK: every report above is of Friday 27 November 2026, in UTC — nothing from an earlier day. &nbsp;OFFICIAL = an authority's own word. &nbsp;REPORTED = carried by named outlets.</div>
   </section>
 
   <footer class="footer">

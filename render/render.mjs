@@ -19,9 +19,10 @@ let html = readFileSync(join(here, 'page.html'), 'utf8')
   .replace(/\{\{LEAD_DECK\}\}/g, day.lead.deck)
   .replace(/\{\{LEAD_FACTS\}\}/g, day.lead.facts.slice(0, 2).map(f => `<li>${f}</li>`).join('\n'))
   .replace(/\{\{LEAD_GRAPHIC_LABEL\}\}/g, day.lead.graphicLabel)
+  .replace(/\{\{LEAD_STATUS\}\}/g, day.lead.status)
   .replace(/\{\{SECONDS\}\}/g, day.seconds.map((s, i) => `
     <article class="card second" id="second-${i}">
-      <div class="card-kicker"><span class="chip">${s.region} · ${s.field}</span><span class="card-country">${s.country}</span></div>
+      <div class="card-kicker"><span class="chip">${s.region} · ${s.field}</span><span class="status">${s.status}</span><span class="card-country">${s.country}</span></div>
       <h3>${s.headline}</h3>
       <p class="deck">${s.deck}</p>
       <div class="graphic" id="graphic-${i}"></div>
@@ -29,7 +30,7 @@ let html = readFileSync(join(here, 'page.html'), 'utf8')
     </article>`).join('\n'))
   .replace(/\{\{BRIEFS\}\}/g, day.briefs.map(b => `
     <article class="card brief">
-      <div class="card-kicker"><span class="chip">${b.region}</span><span class="card-country">${b.country}</span></div>
+      <div class="card-kicker"><span class="chip">${b.region}</span><span class="status">${b.status}</span><span class="card-country">${b.country}</span></div>
       <h4>${b.headline}</h4>
       <p>${b.text}</p>
     </article>`).join('\n'))

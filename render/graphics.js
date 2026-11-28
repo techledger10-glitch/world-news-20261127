@@ -76,41 +76,27 @@
     text(svg, 30, 92, '+72% YEAR ON YEAR', { 'font-size': 13.5, 'font-weight': 800, fill: INK });
   })();
 
-  /* ---- World strip: abstract dotted map with region ticks and pins ---- */
-  (function world() {
-    const svg = document.getElementById('world');
-    if (!svg) return;
-    svg.setAttribute('viewBox', '0 0 972 40');
-    const regions = [
-      { name: 'AMERICAS', x: 100, pins: ['MX-US'] },
-      { name: 'EUROPE', x: 380, pins: ['FR', 'NO'] },
-      { name: 'SOUTH ASIA', x: 545, pins: ['BD', 'BD'] },
-      { name: 'S.E. ASIA', x: 680, pins: ['ID'] },
-      { name: 'ASIA', x: 795, pins: ['JP'] },
-      { name: 'OCEANIA', x: 900, pins: ['NZ'] },
+  /* ---- Footer band line 1: six region dots with story counts ---- */
+  (function regions() {
+    const host = document.getElementById('regions');
+    if (!host) return;
+    const counts = [
+      ['OCEANIA', 1], ['EUROPE', 2], ['SOUTH ASIA', 2],
+      ['SOUTHEAST ASIA', 1], ['AMERICAS', 1], ['ASIA', 1],
     ];
-    // dotted backdrop suggesting a world map, drawn from a coarse land mask
-    // (rows of 60 cells; 1 = land dot). Deterministic, hand-set.
-    const land = [
-      '..........####..............######..####################..........',
-      '....###############.........#########################..#####.....',
-      '..###################......##########################...###.....',
-      '..####################....###########################....##.....',
-      '...#################......####..####################.....#......',
-    ];
-    for (let j = 0; j < land.length; j++) {
-      for (let i = 0; i < land[j].length; i++) {
-        if (land[j][i] === '#') {
-          el('circle', { cx: 30 + i * 16, cy: 4 + j * 7, r: 1.3, fill: 'rgba(22,19,14,0.20)' }, svg);
-        }
-      }
-    }
-    regions.forEach((r) => {
-      el('circle', { cx: r.x, cy: 8, r: 3.6, fill: GOV }, svg);
-      text(svg, r.x, 26, r.name, { 'text-anchor': 'middle', 'font-size': 9.5, 'font-weight': 800, fill: INK, 'letter-spacing': '0.5' });
-      r.pins.forEach((p, i) => {
-        text(svg, r.x - (r.pins.length - 1) * 12 + i * 24, 37, p, { 'text-anchor': 'middle', 'font-size': 8.5, 'font-weight': 700, fill: GOV });
-      });
+    counts.forEach(([name, n]) => {
+      const dot = document.createElement('span');
+      dot.className = 'rdot';
+      const nm = document.createElement('span');
+      nm.className = 'rname';
+      nm.textContent = name;
+      const ct = document.createElement('span');
+      ct.className = 'rcount';
+      ct.textContent = ' (' + n + ')';
+      host.appendChild(dot); host.appendChild(nm); host.appendChild(ct);
+      host.appendChild(document.createTextNode(' · '));
     });
+    // trim trailing separator
+    if (host.lastChild) host.removeChild(host.lastChild);
   })();
 })();

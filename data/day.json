@@ -1,7 +1,7 @@
 {
   "date": "Friday 27 November 2026",
   "dateShort": "27.11.2026",
-  "strapline": "One day, one page: eight reports from six regions",
+  "strapline": "One day, one page - eight reports from six regions and six fields",
   "lead": {
     "region": "Oceania",
     "field": "Politics",
@@ -12,7 +12,8 @@
       "130 seats include a 10-seat overhang (6 National, 4 Te Pati Maori)",
       "National party vote 28.35%, down from 38.1% in 2023; 485,000 special votes counted"
     ],
-    "graphicLabel": "65-65: both blocs one short of a majority"
+    "graphicLabel": "65-65: both blocs one short of the 66-seat majority",
+    "status": "OFFICIAL"
   },
   "seconds": [
     {
@@ -20,6 +21,7 @@
       "field": "Economy",
       "country": "France",
       "headline": "France enters recession",
+      "status": "OFFICIAL",
       "deck": "GDP fell 0.2% in Q3 and 0.02% in Q2, after -0.2% in Q1: two straight contractions.",
       "facts": [
         "10-year borrowing costs passed 5% last month, a 24-year high",
@@ -30,7 +32,8 @@
       "region": "Europe",
       "field": "Business",
       "country": "Norse Atlantic",
-      "headline": "Norse Atlantic's Norwegian unit bankrupt",
+      "headline": "Norse Atlantic unit bankrupt",
+      "status": "OFFICIAL",
       "deck": "Filed in Agder district court on Friday; all flights cancelled, ticket sales stopped.",
       "facts": [
         "Jet fuel $155 a barrel, week to 20 Nov (IATA), after the Iran war began on 28 February",
@@ -43,25 +46,29 @@
       "region": "South Asia",
       "country": "Bangladesh",
       "headline": "Narayanganj clash: 20+ injured",
-      "text": "AL and BNP groups clashed; rubber bullets, tear gas."
+      "text": "AL and BNP groups clashed; rubber bullets, tear gas.",
+      "status": "REPORTED"
     },
     {
       "region": "South Asia",
       "country": "Bangladesh",
       "headline": "Madaripur clash: 5 hurt, 50+ bombs",
-      "text": "Rival processions met after 8pm in Kalkini."
+      "text": "Rival processions met after 8pm in Kalkini.",
+      "status": "REPORTED"
     },
     {
       "region": "Southeast Asia",
       "country": "Indonesia",
       "headline": "Bogor mine flood: search called off",
-      "text": "13 died in an unlicensed gold mine flood."
+      "text": "13 died in an unlicensed gold mine flood.",
+      "status": "REPORTED"
     },
     {
       "region": "Americas",
       "country": "Mexico / United States",
       "headline": "Mexico complains over DEA tip lines",
-      "text": "Formal complaint to Washington over tip lines."
+      "text": "Formal complaint to Washington over tip lines.",
+      "status": "REPORTED"
     }
   ],
   "sport": {
