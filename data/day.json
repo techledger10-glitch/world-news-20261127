@@ -53,7 +53,7 @@
       "country": "Bangladesh",
       "icon": "bomb",
       "headline": "Madaripur clash: 5 hurt, 50+ bombs",
-      "text": "Rival processions clashed in Kalkini; a motorcycle was burned."
+      "text": "Rival processions clashed in Kalkini; more than 50 crude bombs went off."
     },
     {
       "country": "Indonesia",
@@ -77,7 +77,7 @@
     { "figure": "114.81", "label": "Malinin's world record" }
   ],
   "sport": {
-    "headline": "Ilia Malinin sets a short-programme world record of 114.81 at the NHK Trophy in Tokyo, beating Nathan Chen's 113.97 from Beijing 2022"
+    "headline": "Malinin sets a short-programme world record of 114.81"
   },
   "sources": "BBC News, RNZ, CNBC, The Daily Star, The Business Standard, AFP, Reuters, France 24"
 }
