@@ -1,7 +1,7 @@
 {
   "date": "Friday 27 November 2026",
   "dateShort": "27.11.2026",
-  "strapline": "One day, one page - eight reports from six regions and six fields",
+  "strapline": "NZ coalition loses its majority - France in recession - Norse Atlantic bankrupt - 13 die in a Java mine",
   "lead": {
     "region": "Oceania",
     "field": "Politics",
@@ -45,24 +45,28 @@
     {
       "region": "South Asia",
       "country": "Bangladesh",
+      "icon": "ballot",
       "headline": "Narayanganj clash: 20+ injured",
       "text": "AL and BNP groups clashed; rubber bullets, tear gas."
     },
     {
       "region": "South Asia",
       "country": "Bangladesh",
+      "icon": "bomb",
       "headline": "Madaripur clash: 5 hurt, 50+ bombs",
       "text": "Rival processions met after 8pm in Kalkini."
     },
     {
       "region": "Southeast Asia",
       "country": "Indonesia",
+      "icon": "flood",
       "headline": "Bogor mine flood: search called off",
       "text": "13 died in an unlicensed gold mine flood."
     },
     {
       "region": "Americas",
       "country": "Mexico / US",
+      "icon": "flags",
       "headline": "Mexico complains over DEA tip lines",
       "text": "Formal complaint to Washington over tip lines."
     }

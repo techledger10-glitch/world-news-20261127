@@ -49,7 +49,7 @@ body {
   height: 1024px;
   padding: 0 26px;
   display: grid;
-  grid-template-rows: 140px 320px 260px 200px 34px 50px 20px;
+  grid-template-rows: 132px 292px 252px 250px 34px 46px 18px;
   background: var(--paper);
   overflow: hidden;
 }
@@ -57,7 +57,7 @@ body {
 /* ---------- masthead: three centred lines, fixed 140px ---------- */
 .masthead {
   text-align: center;
-  height: 140px;
+  height: 132px;
   overflow: hidden;
   display: flex;
   flex-direction: column;
@@ -88,9 +88,10 @@ body {
 }
 .strap {
   font-family: 'Archivo', sans-serif;
-  font-size: 13px;
-  color: var(--ink-soft);
-  letter-spacing: 1px;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--accent);
+  letter-spacing: 0.6px;
   white-space: nowrap;
 }
 
@@ -101,7 +102,7 @@ body {
   gap: 20px;
   padding: 10px 0;
   border-bottom: 1px solid var(--rule-soft);
-  height: 320px;
+  height: 292px;
   min-height: 0;
   overflow: hidden;
 }
@@ -117,13 +118,13 @@ body {
 .lead-text h1 {
   font-family: 'Playfair Display', Georgia, serif;
   font-weight: 900;
-  font-size: 48px;
+  font-size: 44px;
   line-height: 1.02;
-  margin: 5px 0 7px 0;
+  margin: 5px 0 6px 0;
 }
 .lead-text .deck {
-  font-size: 16px;
-  line-height: 1.24;
+  font-size: 15px;
+  line-height: 1.22;
   color: var(--ink);
 }
 .lead-text ul.facts {
@@ -182,7 +183,7 @@ body {
   gap: 20px;
   padding: 8px 0;
   border-bottom: 1px solid var(--rule-soft);
-  height: 260px;
+  height: 252px;
   min-height: 0;
   overflow: hidden;
 }
@@ -210,6 +211,15 @@ body {
   justify-content: space-between;
   align-items: center;
   gap: 6px;
+}
+.pict {
+  width: 26px;
+  height: 26px;
+  flex: 0 0 auto;
+  color: var(--ink);
+  opacity: 0.65;
+  stroke: currentColor;
+  align-self: center;
 }
 .status {
   font-family: 'Archivo', sans-serif;
@@ -256,7 +266,7 @@ body {
   gap: 14px;
   padding: 8px 0;
   border-bottom: 1px solid var(--rule-soft);
-  height: 200px;
+  height: 250px;
   min-height: 0;
   overflow: hidden;
 }
@@ -264,14 +274,14 @@ body {
 .brief h4 {
   font-family: 'Archivo', sans-serif;
   font-weight: 800;
-  font-size: 18px;
-  line-height: 1.18;
-  margin: 6px 0 4px 0;
+  font-size: 25px;
+  line-height: 1.12;
+  margin: 8px 0 6px 0;
 }
 .brief p {
   font-family: 'Archivo', sans-serif;
-  font-size: 13px;
-  line-height: 1.22;
+  font-size: 14px;
+  line-height: 1.25;
   color: var(--ink-soft);
 }
 
@@ -291,7 +301,7 @@ body {
 
 /* ---------- world strip: two-line footer band ---------- */
 .worldstrip {
-  height: 50px;
+  height: 46px;
   min-height: 0;
   overflow: hidden;
   border-bottom: 3px double var(--rule);
@@ -302,10 +312,17 @@ body {
   font-family: 'Archivo', sans-serif;
 }
 .strip-line1 {
-  font-size: 12px;
+  font-size: 10.5px;
   font-weight: 800;
-  letter-spacing: 0.4px;
+  letter-spacing: 0.2px;
   white-space: nowrap;
+}
+.strip-line1 .rreports {
+  font-size: 9.5px;
+  font-weight: 600;
+  color: var(--ink-soft);
+  letter-spacing: 0.3px;
+  margin-left: 6px;
 }
 .strip-line1 .rdot {
   display: inline-block;
@@ -326,7 +343,7 @@ body {
 
 /* ---------- sources footer ---------- */
 .footer {
-  height: 20px;
+  height: 18px;
   min-height: 0;
   overflow: hidden;
   display: flex;

@@ -9,6 +9,13 @@ const here = dirname(fileURLToPath(import.meta.url));
 const root = join(here, '..');
 const day = JSON.parse(readFileSync(join(root, 'data', 'day.json'), 'utf8'));
 
+const ICONS = {
+  ballot: '<rect x="3" y="10" width="20" height="12" fill="none" stroke-width="1.8"/><rect x="9" y="10" width="8" height="4" fill="none" stroke-width="1.8"/><path d="M8 10 L13 4 L18 10" fill="none" stroke-width="1.8" stroke-linejoin="round"/>',
+  bomb: '<circle cx="11" cy="15" r="7" fill="none" stroke-width="1.8"/><path d="M15 10 L20 5" stroke-width="1.8"/><path d="M20 5 L22 3 M20 5 L23 5 M20 5 L21 8" stroke-width="1.6"/><circle cx="9" cy="13" r="1.6" fill="currentColor" stroke="none"/>',
+  flood: '<rect x="4" y="13" width="18" height="9" fill="none" stroke-width="1.8"/><path d="M13 2 C13 2 8 8 8 11 a5 5 0 0 0 10 0 C18 8 13 2 13 2 Z" fill="none" stroke-width="1.8" stroke-linejoin="round"/>',
+  flags: '<path d="M4 22 V4" stroke-width="1.8"/><path d="M4 5 L13 5 L11 8 L13 11 L4 11 Z" fill="none" stroke-width="1.8" stroke-linejoin="round"/><path d="M22 22 V4" stroke-width="1.8"/><path d="M22 5 L13 5 L15 8 L13 11 L22 11 Z" fill="none" stroke-width="1.8" stroke-linejoin="round"/>',
+};
+
 let html = readFileSync(join(here, 'page.html'), 'utf8')
   .replace(/\{\{DATE\}\}/g, day.date.toUpperCase())
   .replace(/\{\{STRAPLINE\}\}/g, day.strapline.toUpperCase())
@@ -30,7 +37,7 @@ let html = readFileSync(join(here, 'page.html'), 'utf8')
     </article>`).join('\n'))
   .replace(/\{\{BRIEFS\}\}/g, day.briefs.map(b => `
     <article class="card brief">
-      <div class="card-kicker"><span class="chip">${b.region}</span><span class="card-country">${b.country}</span></div>
+      <div class="card-kicker"><svg class="pict" viewBox="0 0 26 26" aria-hidden="true">${ICONS[b.icon] || ''}</svg><span class="chip">${b.region}</span><span class="card-country">${b.country}</span></div>
       <h4>${b.headline}</h4>
       <p>${b.text}</p>
     </article>`).join('\n'))
